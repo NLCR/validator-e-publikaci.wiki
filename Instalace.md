@@ -4,3 +4,6 @@ TODO: viz https://github.com/NLCR/komplexni-validator/wiki/Instalace
 
 ## veraPDF
 TODO
+
+## EPUBCheck
+TODO
