@@ -45,6 +45,20 @@ nebo
 Vlastní tasky lze nakonfigurovat zde: https://github.com/NLCR/validator-e-publikaci/blob/358a94ad8cbbb9b5a00fd831c6e71777fe6b78d4/modules/cliModule/build.gradle
 
 
-
 ## Desktopová aplikace
-TODO:
+
+### Build instalátoru
+```
+./gradlew :modules:guiModule:buildInstaller
+```
+Vyrobí instalátor pro aktulální platformu. 
+Instalátor je uložen do adresáře `modules/guiModule/build/jpackage/`, např.:
+* **ValidatorEpublikaci-2.2.2.dmg** pro MacOs
+* **ValidatorEpublikaci-2.2.2.exe** pro Windows
+
+### Přímé spuštění
+```
+./gradlew :modules:guiModule:run
+```
+Spustí GUI aplikaci přímo.
+
